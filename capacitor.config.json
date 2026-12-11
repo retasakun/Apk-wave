@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.wavespeededit",
+  "appName": "WaveSpeed Edit",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
